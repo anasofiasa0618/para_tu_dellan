@@ -1,0 +1,137 @@
+<!-- =====================
+ARCHIVO 1: index.html (PÁGINA PRINCIPAL)
+===================== -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Amor de mi vida ❤️‍🔥</title>
+
+  <!-- FAVICON (guarda la imagen enviada como favicon.png) -->
+ <link rel="icon" type="favicon.ico" href="favicon.ico">
+<link rel="shortcut icon" href="favicon.ico" type="favicon.ico">
+
+  <!-- AUDIO (guarda tu canción como musica.mp3) -->
+  <audio autoplay loop>
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
+
+  <style>
+    body{
+      font-family: Arial, Helvetica, serif;
+      background:#ffd8d8;
+      margin:0;
+      overflow-x:hidden;
+    }
+
+    /* MOÑITOS CAYENDO */
+    .bow{
+      position: fixed;
+      top:-50px;
+      width:60px;
+      animation: fall linear infinite;
+      opacity:0.3;
+      z-index:0;
+    }
+
+    @keyframes fall{
+      0%{ transform:translateY(-50px) rotate(0deg);} 
+      100%{ transform:translateY(110vh) rotate(360deg);} 
+    }
+
+    header{background:#ff4da6;color:white;padding:20px;text-align:center;position:relative;z-index:1;}
+    nav{background:#ffb3d9;padding:10px;text-align:center;position:relative;z-index:1;}
+    nav a{margin:15px;text-decoration:none;font-weight:bold;color:#99004d;}
+    section{padding:25px;position:relative;z-index:1;}
+    footer{background:#ff4da6;color:white;text-align:center;padding:10px;position:relative;z-index:1;}
+    img{width:250px;border-radius:20px;}
+  </style>
+</head>
+
+<body>
+
+<!-- MOÑITOS GENERADOS -->
+<script>
+for(let i=0;i<25;i++){
+  let bow=document.createElement("img");
+  bow.src="imagen_convertida.png";
+  bow.className="bow";
+  bow.style.left=Math.random()*100+"vw";
+  bow.style.animationDuration=(5+Math.random()*5)+"s";
+  bow.style.animationDelay=Math.random()*5+"s";
+  document.body.appendChild(bow);
+}
+</script>
+
+<header>
+  <h1>Amor de mi vida ❤️‍🔥</h1>
+  <p>
+  "usted es el amor de mi vida"
+  -mensaje de Dellan 29/1/2026.
+  </p>
+</header>
+
+<nav>
+  <a href="#historia">Nuestra historia</a>
+  <a href="https://instagram.com" target="_dellan_garcia">Su Instagram</a>
+</nav>
+
+<section>
+  <h2>Quién es Dellan?</h2>
+  <img src="dellan_converted.jpg" alt="Foto de Dellan">
+   <img src="imagen_2.jpg" alt="Foto de Dellan">
+   <img src="imagen_1.jpg" alt="Foto de Dellan">
+<p>
+ Su nombre:
+es que es tan lindo que es imposible simplemente olvidarlo, su nombre completo es Juan Andres Dellan Garcia. </p>
+
+<p> Edad?:
+es increíble, pero tiene mi misma edad, tiene 15, nacio el 6/08/2010. </p>
+
+<p> como es?:
+si fuera por mi, nunca dejaría de hablar de su personalidad, es super lindo, tanto física como personalmente, primero su físico. Sus ojos, es que cuando los ves bien, te pierdes en ellos, sin darte cuenta te sumerjes en sus tonalidades claras cafes, esos ojos rasgasdos que cuando sonríe te contagia su felicidad, esos mismos ojos que podría mirar toda la eternidad si el me lo permitiese, esos ojos achinados que sin palabras te comunican miles de cosas, esos, esos ojos en los que por decisión propia me quiero perder todos los dias, pero, nunca he hablado de su sonrisa?, no solo me alegra el dia, me lo ilumina, me da una mezcla de felicidad y sentimiento de orgullo saber que me sonríe a mi, saber que sonríe por verme, asi como yo lo hago, esa sonrisa que espero solo sea mia, pq soy demasiado egoista para compartirla con alguien mas. Podria hablar de su risa, de su linda y escandalosa risa, cotagiosa podría decirse, o incluso de su pelo, pq es otra de las cosas que amo demasiado de el, su pelo rubio, mono, amarillo, como quieran llamarlo, esas hilazas de oro, su pelo alborotado cuando se baña, o incluso cuando se despierta, su lindo pelo rubio que pofria peinarlo todo el dia si quisiera, y es extraño, pq nunca me han gustado los rubios, pero el, el es totalmente la excepción, lo amo inclusive mas de lo que podría describir. </p>
+</section>
+
+<section id="historia">
+  <h2>Nuestra historia</h2>
+  <p>sonara gracioso supongo, pero fue algo muy raro, literalemente un dia solo estaba viendo tiktok en la noche, no suelo quedarme hasta tan tarde viendo videos, y justo vi un live de 2 niños en una casa, me meti, y empece a hablar con ellos por el chat, me dijeron q estaba muy linda y Dellan me pidio mi instagram para el amigo, a lo que se lo di, pero yo queria hablar era con dellan, al momento el me empezo a seguir y le dio like a todas mi historias, me escribio y desde ese dia siemplemente no pudimos dejar de hablar, con el tiempo nos dimos cuenta de que teniamos muchisimas cosas en comun, y es raro, pq realemente con el no buscaba nada, solo paso, fue tan natural q me siento tranquila cuando lo escucho o cuando le cuento mis cosas, siento que puedo tenerle confiaza, mas que el niño que me gusta, es mi compañero, es mi diario, es como un yo pero hombre, literalmente hasta nacimos el mismo dia, o sea, que probabilidades habia, no se, pero si, y hasta el dia de hoy, cada q lo veo me gusta mas, es un sentimiento raro, es una emocion incontrolable.</p>
+</section>
+
+<section>
+  <h2>Cosas que me gustan de él</h2>
+  <ul>
+    <li>que no tenemos a nadie en comun, es un nuevo circulo, un nuevo ambiente, nuevas experiencias, no repetimos patrones ni tenemos conexiones antiguas
+</li>
+    <li>no hay prisa, nunca me ha demostrado que quiere ir rapido, me gusta q se lo tome con calma, que nos demos todo el timepo que sea necesario, amo q sea paciente, y o que a los 2 dias ya me diga q me ama</li>
+    <li>no le da miedo lo reciproco, lo intenso, no le importa mandarme 50 mensajes en 30 segundos, y nunca le he pedido que sea asi, y eso es lo que me gusta, pq sin pedirlo el lo hace, pq le nace tratarme asi</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Hecho con amor 💗</p>
+</footer>
+
+</body>
+</html>
+
+
+<!-- =====================
+ARCHIVO 2: pagina2.html
+===================== -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Más sobre Dellan</title>
+  <style>
+    body{font-family:Arial;background:#ffd8d8;text-align:center;padding:40px}
+    a{display:block;margin-top:20px;}
+  </style>
+</head>
+
+<body>
+  <h1>Más sobre él ✨</h1>
+    <p>le gusta snoopy al igual q a miii, le gustan los peluches, y nos gustan los mismos colores. Tiene una hermana que se llama camila, es super bonita, ya la quiero conocer, que me va a caer muy bien, poruqe me gustan mucho los niños y a el igual, tiene un cabello super lindo, y aunque ya hable de si sonrisa me encanta mirarla, es como que me siento nerviosa, como si volviera a ser una niña pequeña</p>
+  <p> y dellan, si lees esto, se q quizas no sea mucho, o no sea un regalo caro o algo asi, pero lo hago con todo el amor del mundo pq quiero sorprenderte, y pq te aseguro que nadie nunca habia hecho algo asi por ti, literl estoy prestando atencion en cada clase de componente digital para poderte hacer esto y que quede bonito, te amo mucho, mas de lo que las palabras puedan expresar, cada q lo dudes entra esta pagina, te lo juro que daria lo que sea por nunca verte mal y siempre verte con esa linda sonrisa. Te ama, sofi.</p>
+</body>
+</html>
